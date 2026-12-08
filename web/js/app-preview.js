@@ -113,7 +113,6 @@
     var root = document.getElementById('app-preview');
     if (!root) return;
 
-    // Solo se arma cuando el usuario se acerca: en la portada no cuesta nada.
     if (!('IntersectionObserver' in window)) { init(root); return; }
 
     var io = new IntersectionObserver(function (entries) {

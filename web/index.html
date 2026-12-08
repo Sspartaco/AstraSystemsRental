@@ -3,26 +3,26 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Codalea · Software para flotas, talleres y comercios en Colombia</title>
-  <meta name="description" content="AstraSystems para administrar flotas y alquiler de vehículos, y {{producto}} para talleres y comercios que venden, cobran y controlan su inventario. Software hecho en Colombia." />
-  <meta name="theme-color" content="#07080c" />
+  <title>Codalea · Programa para talleres, comercios y flotas en Colombia</title>
+  <meta name="description" content="{{producto}} para talleres y comercios que reciben, cotizan, cobran y cuadran la caja, y AstraSystems para administrar flotas y alquiler de vehículos. Software hecho en Colombia." />
+  <meta name="theme-color" content="#14161A" />
   <link rel="canonical" href="https://www.codalea.com.co/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="es_CO" />
   <meta property="og:site_name" content="Codalea" />
-  <meta property="og:title" content="Codalea · Software para flotas, talleres y comercios" />
-  <meta property="og:description" content="Dos productos hechos en Colombia: AstraSystems para flotas y {{producto}} para talleres y comercios. Pruébalo o pide una demo." />
+  <meta property="og:title" content="Codalea · Programa para talleres, comercios y flotas en Colombia" />
+  <meta property="og:description" content="Recibe, cotiza, cobra y cuadra con {{producto}}, o lleva la hoja de vida de cada vehículo con AstraSystems. Pruébalo o pide una demo." />
   <meta property="og:url" content="https://www.codalea.com.co/" />
   <meta property="og:image" content="https://www.codalea.com.co/assets/img/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,600..800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="assets/fonts/archivo-variable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/atkinson-next-400.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/sitio.css" />
   <link rel="stylesheet" href="css/app-preview.css" />
+  <noscript><style>.escenario__marcos{display:none!important}.parada__marco{display:block!important}.recorrido__rejilla{display:block!important}.escenario{position:static!important;padding-top:16px!important}.parada{min-height:0!important}.tirilla--recorrido{margin:16px 0 0!important}</style></noscript>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -36,363 +36,615 @@
   </script>
 </head>
 <body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35z"/><path d="M12 0C5.37 0 0 5.37 0 12c0 2.13.56 4.13 1.53 5.86L.06 23.2a.75.75 0 0 0 .92.92l5.35-1.47A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0zm0 22a9.94 9.94 0 0 1-5.07-1.38l-.36-.22-3.75 1.03 1.03-3.75-.22-.36A9.94 9.94 0 0 1 2 12C2 6.48 6.48 2 12 2s10 4.48 10 10-4.48 10-10 10z"/></symbol>
+      <symbol id="i-flecha" viewBox="0 0 256 256"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"/></symbol>
+      <symbol id="i-abajo" viewBox="0 0 256 256"><path d="M208.49,152.49l-72,72a12,12,0,0,1-17,0l-72-72a12,12,0,0,1,17-17L116,187V40a12,12,0,0,1,24,0V187l51.51-51.52a12,12,0,0,1,17,17Z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 256 256"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"/></symbol>
+      <symbol id="i-x" viewBox="0 0 256 256"><path d="M208.49,191.51a12,12,0,0,1-17,17L128,145,64.49,208.49a12,12,0,0,1-17-17L111,128,47.51,64.49a12,12,0,0,1,17-17L128,111l63.51-63.52a12,12,0,0,1,17,17L145,128Z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 256 256"><path d="M228,128a12,12,0,0,1-12,12H40a12,12,0,0,1,0-24H216A12,12,0,0,1,228,128ZM40,76H216a12,12,0,0,0,0-24H40a12,12,0,0,0,0,24ZM216,180H40a12,12,0,0,0,0,24H216a12,12,0,0,0,0-24Z"/></symbol>
+      <symbol id="i-pausa" viewBox="0 0 256 256"><path d="M200,36H160a20,20,0,0,0-20,20V200a20,20,0,0,0,20,20h40a20,20,0,0,0,20-20V56A20,20,0,0,0,200,36Zm-4,160H164V60h32ZM96,36H56A20,20,0,0,0,36,56V200a20,20,0,0,0,20,20H96a20,20,0,0,0,20-20V56A20,20,0,0,0,96,36ZM92,196H60V60H92Z"/></symbol>
+      <symbol id="i-play" viewBox="0 0 256 256"><path d="M234.49,111.07,90.41,22.94A20,20,0,0,0,60,39.87V216.13a20,20,0,0,0,30.41,16.93l144.08-88.13a19.82,19.82,0,0,0,0-33.86ZM84,208.85V47.15L216.16,128Z"/></symbol>
+      <symbol id="i-correo" viewBox="0 0 256 256"><path d="M32 56h192v144H32z" fill="none" stroke="currentColor" stroke-width="20" stroke-linejoin="round"/><path d="M32 64l96 80 96-80" fill="none" stroke="currentColor" stroke-width="20" stroke-linejoin="round"/></symbol>
+      <filter id="gastado" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="ruido"/>
+        <feColorMatrix in="ruido" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -3.2 0 0 0 2.35" result="mascara"/>
+        <feComposite in="SourceGraphic" in2="mascara" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+
   <a class="saltar" href="#contenido">Saltar al contenido</a>
 
-  <header class="cabecera" data-cabecera>
+  <header class="cabecera">
     <div class="contenedor cabecera__fila">
       <a class="marca" href="#inicio" aria-label="Codalea, inicio">
-        <img src="assets/svg/codalea-logo.svg" alt="" width="132" height="30" />
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 32" fill="none" role="img" aria-label="Codalea">
+          <defs>
+            <linearGradient id="codGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#21D4FD"/>
+              <stop offset="100%" stop-color="#7C3AED"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(0, 4)">
+            <polygon points="12,0 20,4 20,12 12,16 4,12 4,4" stroke="url(#codGrad)" stroke-width="1.5" fill="none"/>
+            <polygon points="12,4 17,7 17,11 12,14 7,11 7,7" fill="url(#codGrad)" opacity="0.6"/>
+            <line x1="12" y1="0" x2="12" y2="16" stroke="url(#codGrad)" stroke-width="0.8" opacity="0.4"/>
+            <line x1="4" y1="4" x2="20" y2="12" stroke="url(#codGrad)" stroke-width="0.8" opacity="0.4"/>
+            <line x1="20" y1="4" x2="4" y2="12" stroke="url(#codGrad)" stroke-width="0.8" opacity="0.4"/>
+          </g>
+          <text x="28" y="21" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#E2E8F0" letter-spacing="0.5">codalea</text>
+        </svg>
       </a>
+      <nav class="menu" id="menu" aria-label="Principal" data-menu>
+        <a href="#talleres">Talleres y comercios</a>
+        <a href="#vehiculos">Vehículos</a>
+        <a href="#precio">Precio</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="boton boton--chico cabecera__probar" href="https://app.codalea.com.co/registro"><span>Probar<span class="solo-escritorio">&nbsp;gratis</span></span></a>
       <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu" data-menu-boton>
         <span class="visualmente-oculto">Abrir menú</span>
-        <span aria-hidden="true"></span><span aria-hidden="true"></span>
+        <svg class="icono" aria-hidden="true"><use href="#i-menu"/></svg>
       </button>
-      <nav class="menu" id="menu" aria-label="Principal" data-menu>
-        <a href="#astrasystems">AstraSystems</a>
-        <a href="#comercio">{{producto}}</a>
-        <a href="#como-trabajamos">Cómo trabajamos</a>
-        <a href="#contacto">Contacto</a>
-        <a class="boton boton--claro boton--chico" href="#contacto" data-producto-destino="">Hablemos</a>
-      </nav>
     </div>
   </header>
 
   <main id="contenido">
 
-    <section class="portada" id="inicio" aria-labelledby="portada-titulo">
-      <div class="portada__fondo" aria-hidden="true"></div>
-      <div class="contenedor">
-        <p class="sobretitulo">Codalea · Software operativo hecho en Colombia</p>
-        <h1 class="portada__titulo" id="portada-titulo">Software para la <em>operación diaria</em> de tu negocio.</h1>
-        <p class="portada__bajada">Dos productos con el mismo cuidado: AstraSystems para quien administra vehículos y {{producto}} para talleres y comercios que venden, cobran y controlan su inventario.</p>
-
-        <div class="productos">
-          <article class="producto producto--astra">
-            <a class="producto__vista" href="#astrasystems" tabindex="-1" aria-hidden="true">
-              <img src="assets/img/product/web-dashboard.jpg" alt="" width="1280" height="800" fetchpriority="high" />
-            </a>
-            <div class="producto__cuerpo">
-              <p class="producto__segmento">Flotas y alquiler de vehículos</p>
-              <h2 class="producto__nombre">AstraSystems</h2>
-              <p class="producto__texto">Cada vehículo con su hoja de vida, su kilometraje y su próximo mantenimiento, desde la web y el celular.</p>
-              <ul class="producto__puntos">
-                <li>Carga tu flota desde Excel</li>
-                <li>Kilometraje validado al registrarlo</li>
-                <li>Rutinas y reservas de taller</li>
-              </ul>
-              <div class="producto__acciones">
-                <a class="boton boton--astra" href="#contacto" data-producto-destino="AstraSystems">Solicitar demo</a>
-                <a class="enlace-flecha" href="#astrasystems">Ver cómo funciona</a>
-              </div>
+    <section class="portada oscuro" id="inicio" aria-labelledby="portada-titulo" data-portada>
+      <div class="portada__cuerpo">
+        <div class="contenedor portada__rejilla">
+          <div class="portada__texto">
+            <p class="sobre">Codalea · Software hecho en Colombia</p>
+            <h1 class="verbos" id="portada-titulo">
+              <span class="verbo es-activo" data-verbo tabindex="0">Recibe.</span>
+              <span class="verbo" data-verbo tabindex="0">Cotiza.</span>
+              <span class="verbo" data-verbo tabindex="0">Cobra.</span>
+              <span class="verbo" data-verbo tabindex="0">Cuadra.</span>
+            </h1>
+            <p class="entradilla">{{producto}} es el programa para talleres y comercios: recibes trabajos por placa, cotizas, vendes y cierras la caja sin cuadernos.</p>
+            <div class="acciones">
+              <a class="boton" href="https://app.codalea.com.co/registro">Probar gratis 30 días <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+              <a class="enlace" href="#recorrido">Ver el recorrido <svg class="icono" aria-hidden="true"><use href="#i-abajo"/></svg></a>
             </div>
-          </article>
-
-          <article class="producto producto--comercio">
-            <a class="producto__vista" href="#comercio" tabindex="-1" aria-hidden="true">
-              <img src="assets/img/comercio/inicio.jpg" alt="" width="1920" height="1200" fetchpriority="high" />
-            </a>
-            <div class="producto__cuerpo">
-              <p class="producto__segmento">Talleres y comercios</p>
-              <h2 class="producto__nombre"><img src="assets/svg/merx-logo.svg" alt="" width="40" height="40" /> {{producto}}</h2>
-              <p class="producto__texto">Recibe trabajos por placa, cotiza, vende y cobra con la caja y el inventario al día, en el computador o en el celular.</p>
-              <ul class="producto__puntos">
-                <li>Nequi, Bre-B, efectivo y tarjeta</li>
-                <li>Inventario por sede</li>
-                <li>Órdenes de trabajo con fotos</li>
-              </ul>
-              <div class="producto__acciones">
-                <a class="boton boton--comercio" href="https://app.codalea.com.co/registro">Probar gratis 30 días</a>
-                <a class="enlace-flecha" href="#comercio">Ver cómo funciona</a>
-              </div>
+            <div class="portada__pie">
+              <p class="mono">Sin tarjeta. Un minuto.</p>
+              <button class="pausa" type="button" data-pausa aria-pressed="false"><svg class="icono" aria-hidden="true"><use href="#i-pausa"/></svg><span>Pausa</span></button>
             </div>
-          </article>
+          </div>
+
+          <div class="portada__escena">
+            <div class="figuras" data-figuras>
+              <figure class="figura es-activa">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/ordenes/nueva</span></div>
+                  <div class="recorte" style="--x:396;--y:110;--w:1092;--h:860;--W:1920">
+                    <img src="assets/img/comercio/recepcion.jpg" width="1920" height="1200" alt="Pantalla para recibir un vehículo con la placa, el kilometraje y el cliente" fetchpriority="high" decoding="async" />
+                  </div>
+                </div>
+                <figcaption>Fig. 1 — Recibir un vehículo · datos de demostración</figcaption>
+              </figure>
+              <figure class="figura">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/cotizaciones/COT-0001</span></div>
+                  <div class="recorte" style="--x:396;--y:120;--w:1250;--h:984;--W:1920">
+                    <img src="assets/img/comercio/cotizacion.jpg" width="1920" height="1200" alt="Cotización enviada con servicios y repuestos, total y opciones para reenviarla" loading="lazy" decoding="async" />
+                  </div>
+                </div>
+                <figcaption>Fig. 2 — Cotización COT-0001 · datos de demostración</figcaption>
+              </figure>
+              <figure class="figura">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/caja</span></div>
+                  <div class="recorte" style="--x:420;--y:503;--w:890;--h:700;--W:1920">
+                    <img src="assets/img/comercio/caja.jpg" width="1920" height="1200" alt="Movimientos del turno de caja con ventas pagadas en Nequi, Bre-B, tarjeta y efectivo" loading="lazy" decoding="async" />
+                  </div>
+                </div>
+                <figcaption>Fig. 3 — Caja por turno · datos de demostración</figcaption>
+              </figure>
+              <figure class="figura">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/caja</span></div>
+                  <div class="recorte" style="--x:420;--y:290;--w:1156;--h:910;--W:1920">
+                    <img src="assets/img/comercio/caja.jpg" width="1920" height="1200" alt="Efectivo esperado en caja y total recibido por cada medio de pago" loading="lazy" decoding="async" />
+                  </div>
+                </div>
+                <figcaption>Fig. 4 — Efectivo esperado y medios de pago · datos de demostración</figcaption>
+              </figure>
+            </div>
+            <span class="placa placa--estampa portada__placa" aria-hidden="true"><span style="--i:0">P</span><span style="--i:1">P</span><span style="--i:2">C</span><span style="--i:3">&nbsp;</span><span style="--i:4">4</span><span style="--i:5">0</span><span style="--i:6">C</span></span>
+            <figure class="celular portada__celular"><img src="assets/img/comercio/movil-inicio.jpg" width="780" height="1688" alt="Inicio del programa en el celular con lo que necesita atención hoy" loading="lazy" decoding="async" /></figure>
+          </div>
         </div>
+      </div>
+      <a class="banda-astra" href="#vehiculos">¿Administras vehículos? AstraSystems lleva la hoja de vida de cada uno <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+    </section>
 
-        <ul class="garantias" aria-label="Lo que puedes verificar">
-          <li><b>Producto real.</b> Todas las pantallas de esta página son capturas del producto con datos de demostración.</li>
-          <li><b>Hecho para Colombia.</b> Pesos, Nequi y Bre-B, festivos y días hábiles, Ley 1581 de datos personales.</li>
-          <li><b>Tus datos son tuyos.</b> Cada empresa ve solo su información y puede exportarla a Excel.</li>
+    <div class="cinta">
+      <div class="cinta__banda" tabindex="0" role="group" aria-label="Lo que ya incluye"><span>Efectivo · Nequi · Daviplata · Bre-B · tarjeta — Festivos y días hábiles — Ley 1581 — Tus datos se exportan a Excel</span></div>
+    </div>
+
+    <section class="seccion apertura" id="talleres" aria-labelledby="talleres-titulo">
+      <div class="contenedor rejilla">
+        <div class="apertura__rotulo">
+          <span class="numeral" aria-hidden="true">01</span>
+          <p class="rotulo">Talleres y comercios</p>
+          <p class="producto">{{producto}}</p>
+        </div>
+        <div class="apertura__texto">
+          <h2 id="talleres-titulo">Del mostrador a la caja, sin cuadernos ni papeles sueltos.</h2>
+          <p class="entradilla">Empieza con talleres de motos y ya trae plantillas para comercio general, ferretería, supermercado y servicios.</p>
+        </div>
+        <div class="bodegon">
+          <img src="assets/img/gen/mostrador.webp" width="2400" height="1600" alt="" loading="lazy" decoding="async" />
+          <img class="moto" src="assets/img/gen/moto.webp" width="2400" height="1600" alt="" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion recorrido papel-2" id="recorrido" aria-labelledby="recorrido-titulo" data-recorrido>
+      <div class="contenedor">
+        <h2 class="visualmente-oculto" id="recorrido-titulo">Una moto, cuatro paradas</h2>
+        <div class="recorrido__rejilla">
+          <div class="recorrido__paradas">
+            <article class="parada" data-paso>
+              <p class="mono parada__n">Parada 1 de 4</p>
+              <h3>Llega la moto: buscas la placa</h3>
+              <p>Aparece con su dueño y su historial. Registras kilometraje, fotos de entrada y el anticipo, si deja.</p>
+              <figure class="parada__marco">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/ordenes/OT-0005</span><span class="placa placa--chip">PPC 40C</span></div>
+                  <button type="button" class="recorte-boton" data-ampliar data-recorte="396,120,1500,1060">
+                    <div class="recorte" style="--x:420;--y:584;--w:912;--h:568;--W:1920">
+                      <img src="assets/img/comercio/orden.jpg" width="1920" height="1200" alt="Orden de trabajo OT-0005 con repuestos y mano de obra" loading="lazy" decoding="async" />
+                    </div>
+                  </button>
+                </div>
+              </figure>
+            </article>
+            <article class="parada" data-paso>
+              <p class="mono parada__n">Parada 2 de 4</p>
+              <h3>Cotizas y el cliente aprueba desde su celular</h3>
+              <p>La envías por WhatsApp, correo o enlace. Al aceptarla se vuelve orden o venta sin volver a digitar.</p>
+              <figure class="parada__marco">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/cotizaciones/COT-0001</span></div>
+                  <button type="button" class="recorte-boton" data-ampliar data-recorte="396,120,1500,990">
+                    <div class="recorte" style="--x:800;--y:900;--w:532;--h:180;--W:1920">
+                      <img src="assets/img/comercio/cotizacion.jpg" width="1920" height="1200" alt="Total de la cotización COT-0001 con subtotal e IVA incluido" loading="lazy" decoding="async" />
+                    </div>
+                  </button>
+                </div>
+              </figure>
+            </article>
+            <article class="parada" data-paso>
+              <p class="mono parada__n">Parada 3 de 4</p>
+              <h3>Cobras como te paguen</h3>
+              <p>Efectivo, Nequi, Daviplata, Bre-B, transferencia o tarjeta, y varios medios en la misma venta.</p>
+              <figure class="parada__marco">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/caja</span></div>
+                  <button type="button" class="recorte-boton" data-ampliar data-recorte="420,290,1452,910">
+                    <div class="recorte" style="--x:420;--y:503;--w:912;--h:697;--W:1920">
+                      <img src="assets/img/comercio/caja.jpg" width="1920" height="1200" alt="Movimientos del turno de caja con el medio de pago de cada venta" loading="lazy" decoding="async" />
+                    </div>
+                  </button>
+                </div>
+              </figure>
+            </article>
+            <article class="parada" data-paso>
+              <p class="mono parada__n">Parada 4 de 4</p>
+              <h3>Cuadras la caja contando el efectivo</h3>
+              <p>Abres con base, cierras contando. El sistema calcula la diferencia.</p>
+              <figure class="parada__marco">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/caja</span></div>
+                  <button type="button" class="recorte-boton" data-ampliar data-recorte="420,290,1452,910">
+                    <div class="recorte" style="--x:420;--y:290;--w:1452;--h:182;--W:1920">
+                      <img src="assets/img/comercio/caja.jpg" width="1920" height="1200" alt="Efectivo esperado en caja y total recibido por cada medio de pago" loading="lazy" decoding="async" />
+                    </div>
+                  </button>
+                </div>
+              </figure>
+            </article>
+          </div>
+
+          <div class="escenario" data-escenario>
+            <div class="escenario__marcos" data-marcos>
+              <figure class="figura figura--vertical es-activa">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/ordenes/OT-0005</span><span class="placa placa--chip">PPC 40C</span></div>
+                  <button type="button" class="recorte-boton" data-ampliar data-recorte="396,120,1500,1060">
+                    <div class="recorte" style="--x:396;--y:120;--w:1484;--h:1060;--W:1920">
+                      <img src="assets/img/comercio/orden.jpg" width="1920" height="1200" alt="Orden de trabajo OT-0005 de una moto con repuestos, mano de obra, responsable e historial" loading="lazy" decoding="async" />
+                    </div>
+                  </button>
+                </div>
+              </figure>
+              <figure class="figura figura--vertical">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/cotizaciones/COT-0001</span></div>
+                  <button type="button" class="recorte-boton" data-ampliar data-recorte="396,120,1500,990">
+                    <div class="recorte" style="--x:396;--y:120;--w:1500;--h:1071;--W:1920">
+                      <img src="assets/img/comercio/cotizacion.jpg" width="1920" height="1200" alt="Cotización COT-0001 con servicios y repuestos, vigencia y opciones para enviarla" loading="lazy" decoding="async" />
+                    </div>
+                  </button>
+                </div>
+              </figure>
+              <figure class="figura figura--vertical">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/caja</span></div>
+                  <button type="button" class="recorte-boton" data-ampliar data-recorte="420,290,1452,910">
+                    <div class="recorte" style="--x:420;--y:503;--w:912;--h:651;--W:1920">
+                      <img src="assets/img/comercio/caja.jpg" width="1920" height="1200" alt="Movimientos del turno de caja con ventas pagadas por distintos medios" loading="lazy" decoding="async" />
+                    </div>
+                  </button>
+                </div>
+              </figure>
+              <figure class="figura figura--vertical">
+                <div class="marco">
+                  <div class="marco__barra"><span class="ruta">/caja</span></div>
+                  <button type="button" class="recorte-boton" data-ampliar data-recorte="420,290,1452,910">
+                    <div class="recorte" style="--x:420;--y:290;--w:1274;--h:910;--W:1920">
+                      <img src="assets/img/comercio/caja.jpg" width="1920" height="1200" alt="Efectivo esperado en caja y total recibido por cada medio de pago" loading="lazy" decoding="async" />
+                    </div>
+                  </button>
+                </div>
+              </figure>
+            </div>
+            <div class="tirilla tirilla--recorrido" data-tirilla>
+              <div class="tirilla__papel">
+                <p class="mono tirilla__titulo">Caja · datos de demostración</p>
+                <ul class="tirilla__lineas">
+                  <li class="es-impresa"><span>OT-0005 · PPC 40C</span><b>$67.000</b></li>
+                  <li><span>COT-0001</span><b>$118.000</b></li>
+                  <li><span>V-0005 · Bre-B</span><b>$208.000</b></li>
+                  <li><span>Efectivo esperado</span><b>$378.000</b></li>
+                </ul>
+              </div>
+              <svg class="sello" viewBox="0 0 220 84" role="img" aria-label="Cuadrada" data-sello>
+                <g filter="url(#gastado)">
+                  <rect x="4" y="4" width="212" height="76" rx="6" fill="none" stroke="currentColor" stroke-width="5"/>
+                  <text x="110" y="57" text-anchor="middle" font-size="42" textLength="184" lengthAdjust="spacingAndGlyphs">CUADRADA</text>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion bodega" aria-labelledby="bodega-titulo">
+      <div class="contenedor">
+        <div class="bodega__cabeza">
+          <h3 id="bodega-titulo">La bodega se descuenta sola.</h3>
+          <p>Existencias por sede, compras que suben el inventario y avisos cuando algo baja del mínimo.</p>
+        </div>
+        <div class="bodega__lamina" data-observar>
+          <figure>
+            <div class="marco">
+              <div class="marco__barra"><span class="ruta">/inventario</span></div>
+              <div class="marco__cuerpo">
+                <button type="button" class="recorte-boton" data-ampliar data-recorte="396,120,1500,1060">
+                  <div class="recorte" style="--x:396;--y:120;--w:1500;--h:1060;--W:1920">
+                    <img src="assets/img/comercio/inventario.jpg" width="1920" height="1200" alt="Inventario por sede con productos agotados, bajo mínimo y valor del inventario" loading="lazy" decoding="async" />
+                  </div>
+                </button>
+                <span class="anotacion anotacion--agotado" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path pathLength="1" d="M8 34C6 14 38 4 62 6C90 9 98 30 84 46C66 62 22 58 10 42C5 36 8 30 14 24"/></svg></span>
+                <span class="nota nota--agotado">Aviso al llegar a cero</span>
+              </div>
+            </div>
+            <figcaption>Fig. 5 — Inventario por sede · datos de demostración</figcaption>
+          </figure>
+          <img class="bodega__repuestos" src="assets/img/gen/repuestos.webp" width="1600" height="1600" alt="" loading="lazy" decoding="async" />
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion celulares campo campo--a" aria-labelledby="celulares-titulo">
+      <div class="contenedor celulares__rejilla">
+        <h3 class="celulares__titulo" id="celulares-titulo"><span class="tit-izq">En el</span><span class="tit-der">celular</span></h3>
+        <ul class="celulares__lista" aria-label="Pantallas del celular">
+          <li>
+            <figure class="celular">
+              <button type="button" class="recorte-boton" data-ampliar>
+                <img src="assets/img/comercio/movil-inicio.jpg" width="780" height="1688" alt="Inicio en el celular con lo que necesita atención hoy" loading="lazy" decoding="async" />
+              </button>
+            </figure>
+            <svg class="trazo" viewBox="0 0 44 30" aria-hidden="true"><path d="M22 28C8 24 36 12 22 2"/></svg>
+            <p class="nota">Lo de hoy, de un vistazo</p>
+          </li>
+          <li>
+            <figure class="celular">
+              <button type="button" class="recorte-boton" data-ampliar>
+                <img src="assets/img/comercio/movil-mecanico.jpg" width="780" height="1688" alt="Pantalla del mecánico con sus órdenes asignadas" loading="lazy" decoding="async" />
+              </button>
+            </figure>
+            <svg class="trazo" viewBox="0 0 44 30" aria-hidden="true"><path d="M22 28C8 24 36 12 22 2"/></svg>
+            <p class="nota">La pantalla del mecánico</p>
+          </li>
+          <li>
+            <figure class="celular">
+              <button type="button" class="recorte-boton" data-ampliar>
+                <img src="assets/img/comercio/movil-venta.jpg" width="780" height="1688" alt="Nueva venta desde el celular" loading="lazy" decoding="async" />
+              </button>
+            </figure>
+            <svg class="trazo" viewBox="0 0 44 30" aria-hidden="true"><path d="M22 28C8 24 36 12 22 2"/></svg>
+            <p class="nota">Vender desde el celular</p>
+          </li>
         </ul>
       </div>
     </section>
 
-    <section class="capitulo capitulo--astra" id="astrasystems" aria-labelledby="astra-titulo">
+    <section class="seccion libro" aria-labelledby="libro-titulo">
       <div class="contenedor">
-        <header class="capitulo__cabeza">
-          <p class="capitulo__numero">01 — AstraSystems</p>
-          <div>
-            <h2 class="capitulo__titulo" id="astra-titulo">Cada vehículo con su historia y su próximo paso.</h2>
-            <div class="segmentos" role="group" aria-label="Tipo de operación">
-              <button type="button" class="segmentos__opcion" aria-pressed="true" data-segmento="alquiler">Empresas de alquiler</button>
-              <button type="button" class="segmentos__opcion" aria-pressed="false" data-segmento="propia">Empresas con flota propia</button>
-            </div>
-            <p class="capitulo__bajada" data-segmento-texto="alquiler">Entre un alquiler y el siguiente sabes qué vehículo está disponible, cuál necesita taller y qué documentos están por vencer.</p>
-            <p class="capitulo__bajada" data-segmento-texto="propia" hidden>Cada vehículo de tu operación con su kilometraje, sus documentos y su mantenimiento al día, sin planillas sueltas.</p>
+        <h2 class="visualmente-oculto" id="libro-titulo">Lo demás que ya trae</h2>
+        <ul class="libro__lista">
+          <li class="libro__fila"><span class="mono">01</span><h3>Clientes y proveedores</h3><p>Historial de compras, saldos y autorización de datos con evidencia.</p></li>
+          <li class="libro__fila"><span class="mono">02</span><h3>Atención al cliente</h3><p>Peticiones, quejas y reclamos con sus plazos legales en días hábiles.</p></li>
+          <li class="libro__fila"><span class="mono">03</span><h3>Facturación</h3><p>Numera con tu resolución o registra el número de tu proveedor de facturación.</p></li>
+          <li class="libro__fila"><span class="mono">04</span><h3>Etiquetas con código de barras</h3><p>Imprime etiquetas con código de barras desde el navegador.</p><img class="libro__lector" src="assets/img/gen/lector.webp" width="1600" height="1600" alt="" loading="lazy" decoding="async" /></li>
+          <li class="libro__fila"><span class="mono">05</span><h3>Usuarios y permisos con PIN</h3><p>Roles por persona y PIN para autorizar anulaciones y descuentos.</p></li>
+          <li class="libro__fila"><span class="mono">06</span><h3>Importación desde Excel</h3><p>Carga tu catálogo de una vez, con los errores marcados por fila.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion precio papel-2" id="precio" aria-labelledby="precio-titulo">
+      <div class="contenedor rejilla precio__rejilla">
+        <div class="etiqueta">
+          <svg class="etiqueta__cordel" viewBox="0 0 96 150" aria-hidden="true"><path d="M48 150C48 112 20 100 30 62S74 22 52 0"/></svg>
+          <span class="etiqueta__ojal" aria-hidden="true"></span>
+          <p class="mono etiqueta__plan">Plan Completo</p>
+          <div class="etiqueta__ranura"><span data-precio>Precio por definir</span></div>
+          <p class="mono etiqueta__plan">Lo que sí está definido</p>
+          <ul class="etiqueta__lista">
+            <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>30 días gratis con todo incluido</span></li>
+            <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>No pedimos tarjeta</span></li>
+            <li><svg class="icono" aria-hidden="true"><use href="#i-check"/></svg><span>Tus datos se conservan cuando decidas continuar</span></li>
+          </ul>
+        </div>
+        <div class="precio__texto">
+          <h2 id="precio-titulo">¿Cuánto cuesta?</h2>
+          <div class="acciones">
+            <a class="boton" href="https://app.codalea.com.co/registro">Crear mi cuenta gratis <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+            <a class="boton boton--secundario" href="#contacto" data-producto-destino="{{producto}}">Avísame cuando haya precio <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a>
           </div>
-        </header>
+        </div>
+      </div>
+    </section>
 
-        <ol class="pasos">
-          <li class="paso">
-            <div class="paso__texto">
-              <p class="paso__numero">Paso 1</p>
-              <h3 class="paso__titulo">Registra tu flota de una vez</h3>
-              <p>Sube tus vehículos desde Excel o CSV. Antes de confirmar ves qué entra y qué tiene errores: nada se guarda sin que lo revises.</p>
-              <p data-segmento-texto="alquiler">Cada vehículo queda con su ficha técnica, sus documentos y su estado, listo para saber cuál puedes entregar.</p>
-              <p data-segmento-texto="propia" hidden>Cada vehículo queda con su ficha técnica, sus documentos y su historial completo de cambios.</p>
-            </div>
-            <button type="button" class="captura" data-ampliar>
-              <img src="assets/img/product/web-import.jpg" alt="Carga masiva de AstraSystems mostrando la vista previa de los vehículos antes de importarlos" width="1280" height="800" loading="lazy" decoding="async" />
-              <span class="captura__pie">Carga masiva con vista previa de errores</span>
-            </button>
-          </li>
-          <li class="paso">
-            <div class="paso__texto">
-              <p class="paso__numero">Paso 2</p>
-              <h3 class="paso__titulo">Controla el recorrido</h3>
-              <p>El kilometraje se registra desde la web o el celular. Si una lectura no es coherente con la anterior, el sistema la rechaza antes de guardarla.</p>
-              <p data-segmento-texto="alquiler">Ideal para registrar la salida y el regreso de cada alquiler.</p>
-              <p data-segmento-texto="propia" hidden>Ideal para que cada conductor reporte sin depender de la oficina.</p>
-            </div>
-            <button type="button" class="captura" data-ampliar>
-              <img src="assets/img/product/web-tracking.jpg" alt="Control de recorrido con el historial de kilometraje de un vehículo" width="1280" height="800" loading="lazy" decoding="async" />
-              <span class="captura__pie">Historial de kilometraje con validación</span>
-            </button>
-          </li>
-          <li class="paso">
-            <div class="paso__texto">
-              <p class="paso__numero">Paso 3</p>
-              <h3 class="paso__titulo">Mantén sin sorpresas</h3>
-              <p>Define cada cuántos kilómetros, horas o días toca cada servicio y el sistema proyecta el próximo. Las reservas de taller llevan fotos del antes y el después, y se bloquean si se cruzan.</p>
-            </div>
-            <button type="button" class="captura" data-ampliar>
-              <img src="assets/img/product/web-routines.jpg" alt="Rutinas de mantenimiento con periodicidades por kilometraje y tiempo" width="1280" height="800" loading="lazy" decoding="async" />
-              <span class="captura__pie">Rutinas por kilometraje, horas o días</span>
-            </button>
-          </li>
-          <li class="paso">
-            <div class="paso__texto">
-              <p class="paso__numero">Paso 4</p>
-              <h3 class="paso__titulo">Decide con el panel</h3>
-              <p>Vehículos activos, en taller, documentos vencidos y cobertura de mantenimiento en una sola vista. Los reportes salen en pantalla o en Excel y PDF para llevar a una reunión.</p>
-            </div>
-            <button type="button" class="captura" data-ampliar>
-              <img src="assets/img/product/web-dashboard.jpg" alt="Panel de AstraSystems con vehículos activos, en taller, documentos vencidos y cobertura de rutinas" width="1280" height="800" loading="lazy" decoding="async" />
-              <span class="captura__pie">Panel del día con alertas</span>
-            </button>
-          </li>
-        </ol>
+    <section class="carril" aria-label="Cambio de carril">
+      <div class="carril__interior">
+        <div class="carril__capa carril__capa--a">
+          <img class="vehiculo vehiculo--moto" src="assets/img/gen/moto.webp" width="2400" height="1600" alt="" loading="lazy" decoding="async" />
+          <div class="contenedor carril__texto">
+            <p class="carril__titulo">¿Y si lo tuyo son los vehículos?</p>
+          </div>
+        </div>
+        <div class="carril__capa carril__capa--b">
+          <img class="vehiculo vehiculo--camioneta" src="assets/img/gen/camioneta.webp" width="2400" height="1600" alt="" loading="lazy" decoding="async" />
+          <div class="contenedor carril__texto">
+            <p class="carril__titulo">Cambia de carril: AstraSystems.</p>
+          </div>
+        </div>
+        <div class="linea-carril" aria-hidden="true"></div>
+      </div>
+    </section>
 
-        <div class="movil">
-          <div class="movil__texto">
-            <p class="capitulo__numero">En el celular</p>
-            <h3 class="movil__titulo">La operación, parado al lado del vehículo.</h3>
-            <ul class="lista-chequeo">
+    <section class="seccion astra campo campo--b" id="vehiculos" aria-labelledby="astra-titulo">
+      <div class="astra__franja">
+        <img src="assets/img/gen/patio.webp" width="2800" height="1200" alt="" loading="lazy" decoding="async" />
+      </div>
+      <div class="contenedor">
+        <div class="astra__cabeza">
+          <span class="numeral" aria-hidden="true">02</span>
+          <h2 id="astra-titulo">Cada vehículo con su historia y su próximo paso.</h2>
+        </div>
+        <div class="astra__cuerpo">
+          <div class="astra__texto">
+            <div class="carpeta" role="group" aria-label="Tipo de operación">
+              <button type="button" class="carpeta__pestana" aria-pressed="true" data-segmento="alquiler">Empresas de alquiler</button>
+              <button type="button" class="carpeta__pestana" aria-pressed="false" data-segmento="propia">Flota propia</button>
+            </div>
+            <div class="carpeta__hoja">
+              <p data-segmento-texto="alquiler">Entre un alquiler y el siguiente sabes qué vehículo está disponible, cuál necesita taller y qué documentos están por vencer.</p>
+              <p data-segmento-texto="propia" hidden>Cada vehículo de tu operación con su kilometraje, sus documentos y su mantenimiento al día, sin planillas sueltas.</p>
+            </div>
+            <ul class="astra__puntos">
               <li><b>Funciona sin señal.</b> El kilometraje, la reserva y las fotos se guardan y se envían solos al recuperar conexión.</li>
               <li><b>Valida antes de enviar.</b> Muestra el rango de kilometraje válido mientras escribes.</li>
               <li><b>Cámara integrada.</b> Cada foto queda asociada al estado de la reserva: al entregar y al retirar.</li>
             </ul>
-            <p class="nota">App para Android. Toca las pestañas: es una simulación con datos de ejemplo.</p>
+            <p class="nota-app">App para Android. Toca las pestañas: es una simulación.</p>
           </div>
-          <div class="ap-phone" id="app-preview">
-            <div class="ap-screen-wrap">
-              <div class="ap-notch" aria-hidden="true"></div>
-              <div class="ap-top">
-                <b>AstraSystems</b>
-                <span>Operación de campo</span>
+          <div class="astra__movil">
+            <div class="ap-phone" id="app-preview">
+              <div class="ap-screen-wrap">
+                <div class="ap-top">
+                  <b>AstraSystems</b>
+                  <span>Operación de campo</span>
+                </div>
+                <div class="ap-screen" data-ap-screen role="tabpanel" aria-live="polite"></div>
+                <div class="ap-tabs" role="tablist" aria-label="Pantallas de la app">
+                  <button class="ap-tab" type="button" role="tab" data-ap-tab="panel" aria-selected="true">Panel</button>
+                  <button class="ap-tab" type="button" role="tab" data-ap-tab="flota" aria-selected="false">Flota</button>
+                  <button class="ap-tab" type="button" role="tab" data-ap-tab="recorrido" aria-selected="false">Recorrido</button>
+                  <button class="ap-tab" type="button" role="tab" data-ap-tab="taller" aria-selected="false">Taller</button>
+                </div>
               </div>
-              <div class="ap-screen" data-ap-screen role="tabpanel" aria-live="polite"></div>
-              <div class="ap-tabs" role="tablist" aria-label="Pantallas de la app">
-                <button class="ap-tab" type="button" role="tab" data-ap-tab="panel" aria-selected="true">Panel</button>
-                <button class="ap-tab" type="button" role="tab" data-ap-tab="flota" aria-selected="false">Flota</button>
-                <button class="ap-tab" type="button" role="tab" data-ap-tab="recorrido" aria-selected="false">Recorrido</button>
-                <button class="ap-tab" type="button" role="tab" data-ap-tab="taller" aria-selected="false">Taller</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion pantallas" aria-labelledby="pantallas-titulo">
+      <div class="contenedor pantallas__cabeza">
+        <h2 class="visualmente-oculto" id="pantallas-titulo">Cuatro pantallas de AstraSystems</h2>
+        <p class="mono">Cuatro pantallas de AstraSystems · datos de demostración</p>
+        <div class="pantallas__mando">
+          <button class="flecha flecha--atras" type="button" data-carril-atras aria-label="Pantalla anterior"><svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></button>
+          <span class="mono" data-carril-indicador aria-live="polite">1/4</span>
+          <button class="flecha" type="button" data-carril-adelante aria-label="Pantalla siguiente"><svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></button>
+        </div>
+      </div>
+      <div class="pantallas__carril" data-carril tabindex="0" role="group" aria-label="Pantallas de AstraSystems">
+        <article class="pantalla">
+          <h3>Sube toda la flota desde Excel</h3>
+          <figure class="marco">
+            <div class="marco__barra"><span class="ruta">/flota/importar</span></div>
+            <button type="button" class="recorte-boton" data-ampliar>
+              <div class="recorte" style="--x:228;--y:60;--w:1052;--h:740;--W:1280">
+                <img src="assets/img/product/web-import.jpg" width="1280" height="800" alt="Carga masiva de AstraSystems mostrando la vista previa de los vehículos antes de importarlos" loading="lazy" decoding="async" />
               </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="llamado llamado--astra">
-          <div>
-            <h3>¿Quieres verlo con tu flota?</h3>
-            <p>En la demo cargamos algunos de tus vehículos y te mostramos el recorrido completo.</p>
-          </div>
-          <a class="boton boton--astra" href="#contacto" data-producto-destino="AstraSystems">Solicitar demo de AstraSystems</a>
-        </div>
+            </button>
+          </figure>
+          <p>Sube tus vehículos desde Excel o CSV. Antes de confirmar ves qué entra y qué tiene errores: nada se guarda sin que lo revises.</p>
+          <p data-segmento-texto="alquiler">Cada vehículo queda con su ficha técnica, sus documentos y su estado, listo para saber cuál puedes entregar.</p>
+          <p data-segmento-texto="propia" hidden>Cada vehículo queda con su ficha técnica, sus documentos y su historial completo de cambios.</p>
+        </article>
+        <article class="pantalla">
+          <h3>Un kilometraje imposible no entra</h3>
+          <figure class="marco">
+            <div class="marco__barra"><span class="ruta">/recorrido</span></div>
+            <button type="button" class="recorte-boton" data-ampliar>
+              <div class="recorte" style="--x:228;--y:60;--w:1052;--h:740;--W:1280">
+                <img src="assets/img/product/web-tracking.jpg" width="1280" height="800" alt="Control de recorrido con el historial de kilometraje de un vehículo" loading="lazy" decoding="async" />
+              </div>
+            </button>
+          </figure>
+          <p>El kilometraje se registra desde la web o el celular. Si una lectura no es coherente con la anterior, el sistema la rechaza antes de guardarla.</p>
+          <p data-segmento-texto="alquiler">Ideal para registrar la salida y el regreso de cada alquiler.</p>
+          <p data-segmento-texto="propia" hidden>Ideal para que cada conductor reporte sin depender de la oficina.</p>
+        </article>
+        <article class="pantalla">
+          <h3>El próximo mantenimiento se calcula solo</h3>
+          <figure class="marco">
+            <div class="marco__barra"><span class="ruta">/rutinas</span></div>
+            <button type="button" class="recorte-boton" data-ampliar>
+              <div class="recorte" style="--x:228;--y:60;--w:1052;--h:740;--W:1280">
+                <img src="assets/img/product/web-routines.jpg" width="1280" height="800" alt="Rutinas de mantenimiento con periodicidades por kilometraje y tiempo" loading="lazy" decoding="async" />
+              </div>
+            </button>
+          </figure>
+          <p>Define cada cuántos kilómetros, horas o días toca cada servicio y el sistema proyecta el próximo. Las reservas de taller llevan fotos del antes y el después, y se bloquean si se cruzan.</p>
+        </article>
+        <article class="pantalla">
+          <h3>Lo urgente aparece primero</h3>
+          <figure class="marco">
+            <div class="marco__barra"><span class="ruta">/panel</span></div>
+            <button type="button" class="recorte-boton" data-ampliar>
+              <div class="recorte" style="--x:228;--y:60;--w:1052;--h:740;--W:1280">
+                <img src="assets/img/product/web-dashboard.jpg" width="1280" height="800" alt="Panel de AstraSystems con vehículos activos, en taller, documentos vencidos y cobertura de rutinas" loading="lazy" decoding="async" />
+              </div>
+            </button>
+          </figure>
+          <p>Vehículos activos, en taller, documentos vencidos y cobertura de mantenimiento en una sola vista. Los reportes salen en pantalla o en Excel y PDF para llevar a una reunión.</p>
+        </article>
       </div>
     </section>
 
-    <section class="capitulo capitulo--comercio" id="comercio" aria-labelledby="comercio-titulo">
+    <section class="seccion engano" aria-labelledby="engano-titulo">
       <div class="contenedor">
-        <header class="capitulo__cabeza">
-          <p class="capitulo__numero">02 — {{producto}}</p>
-          <div>
-            <h2 class="capitulo__titulo" id="comercio-titulo">Del mostrador a la caja, sin cuadernos ni papeles sueltos.</h2>
-            <p class="capitulo__bajada">Para talleres y comercios en Colombia. Empieza con talleres de motos y ya trae plantillas para comercio general, ferretería, supermercado y servicios.</p>
+        <div class="engano__hoja">
+          <div class="engano__texto">
+            <h3 id="engano-titulo">Intenta guardar un kilometraje imposible.</h3>
+            <p>Escribe una lectura menor que la anterior. AstraSystems la rechaza antes de guardarla.</p>
           </div>
-        </header>
-
-        <ol class="pasos">
-          <li class="paso">
-            <div class="paso__texto">
-              <p class="paso__numero">Paso 1</p>
-              <h3 class="paso__titulo">Recibe el trabajo</h3>
-              <p>Busca la placa y aparece la moto con su dueño y su historial. Registra el kilometraje, las fotos de entrada y, si el cliente deja dinero, el anticipo.</p>
+          <div class="odometro-caja" data-odometro>
+            <div class="odometro" role="img" aria-label="Odómetro">
+              <span class="digito" style="--d:0"><span class="digito__tira">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span>
+              <span class="digito" style="--d:8"><span class="digito__tira">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span>
+              <span class="digito" style="--d:6"><span class="digito__tira">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span>
+              <span class="odometro__punto">.</span>
+              <span class="digito" style="--d:4"><span class="digito__tira">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span>
+              <span class="digito" style="--d:2"><span class="digito__tira">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span>
+              <span class="digito" style="--d:0"><span class="digito__tira">0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9</span></span>
             </div>
-            <button type="button" class="captura" data-ampliar>
-              <img src="assets/img/comercio/orden.jpg" alt="Orden de trabajo de un taller con repuestos, mano de obra, responsable e historial" width="1920" height="1200" loading="lazy" decoding="async" />
-              <span class="captura__pie">Orden de trabajo con repuestos y mano de obra</span>
-            </button>
-          </li>
-          <li class="paso">
-            <div class="paso__texto">
-              <p class="paso__numero">Paso 2</p>
-              <h3 class="paso__titulo">Cotiza y que el cliente acepte desde su celular</h3>
-              <p>Envía la cotización por WhatsApp, correo o enlace. El cliente la acepta desde su teléfono y se convierte en orden o venta sin volver a digitar.</p>
-            </div>
-            <button type="button" class="captura" data-ampliar>
-              <img src="assets/img/comercio/cotizacion.jpg" alt="Cotización enviada con servicios y repuestos, vigencia y condiciones" width="1920" height="1200" loading="lazy" decoding="async" />
-              <span class="captura__pie">Cotización con vigencia y versiones</span>
-            </button>
-          </li>
-          <li class="paso">
-            <div class="paso__texto">
-              <p class="paso__numero">Paso 3</p>
-              <h3 class="paso__titulo">Vende y cobra como te pagan</h3>
-              <p>Busca o escanea el producto, recibe efectivo, Nequi, Daviplata, Bre-B, transferencia o tarjeta, y mezcla medios en una misma venta. La caja se abre con base y se cierra contando el efectivo.</p>
-            </div>
-            <button type="button" class="captura" data-ampliar>
-              <img src="assets/img/comercio/caja.jpg" alt="Caja abierta con el efectivo esperado y los movimientos del turno" width="1920" height="1200" loading="lazy" decoding="async" />
-              <span class="captura__pie">Caja por turno con efectivo esperado</span>
-            </button>
-          </li>
-          <li class="paso">
-            <div class="paso__texto">
-              <p class="paso__numero">Paso 4</p>
-              <h3 class="paso__titulo">Controla el inventario y los números</h3>
-              <p>Existencias por sede con cada entrada y salida, compras que suben el inventario solas y reportes de ventas, caja y cartera en Excel.</p>
-            </div>
-            <button type="button" class="captura" data-ampliar>
-              <img src="assets/img/comercio/inventario.jpg" alt="Inventario por sede con productos agotados, bajo mínimo y valor del inventario" width="1920" height="1200" loading="lazy" decoding="async" />
-              <span class="captura__pie">Inventario con alertas de faltantes</span>
-            </button>
-          </li>
-        </ol>
-
-        <div class="telefonos" aria-label="{{producto}} en el celular">
-          <figure>
-            <button type="button" class="captura captura--telefono" data-ampliar>
-              <img src="assets/img/comercio/movil-inicio.jpg" alt="Inicio de {{producto}} en el celular con lo que necesita atención hoy" width="780" height="1688" loading="lazy" decoding="async" />
-            </button>
-            <figcaption>Lo de hoy, de un vistazo</figcaption>
-          </figure>
-          <figure>
-            <button type="button" class="captura captura--telefono" data-ampliar>
-              <img src="assets/img/comercio/movil-mecanico.jpg" alt="Pantalla del mecánico con sus órdenes asignadas" width="780" height="1688" loading="lazy" decoding="async" />
-            </button>
-            <figcaption>Pantalla del mecánico</figcaption>
-          </figure>
-          <figure>
-            <button type="button" class="captura captura--telefono" data-ampliar>
-              <img src="assets/img/comercio/movil-venta.jpg" alt="Nueva venta desde el celular" width="780" height="1688" loading="lazy" decoding="async" />
-            </button>
-            <figcaption>Vender desde el celular</figcaption>
-          </figure>
-        </div>
-
-        <h3 class="subtitulo">También incluye</h3>
-        <ul class="incluye">
-          <li><b>Clientes y proveedores</b><span>Historial de compras, saldos y autorización de datos con evidencia.</span></li>
-          <li><b>Atención al cliente</b><span>Peticiones, quejas y reclamos con sus plazos legales en días hábiles.</span></li>
-          <li><b>Facturación</b><span>Numera con tu resolución o registra el número de tu proveedor de facturación.</span></li>
-          <li><b>Etiquetas</b><span>Imprime etiquetas con código de barras desde el navegador.</span></li>
-          <li><b>Usuarios y permisos</b><span>Roles por persona y PIN para autorizar anulaciones y descuentos.</span></li>
-          <li><b>Importación desde Excel</b><span>Carga tu catálogo de una vez, con los errores marcados por fila.</span></li>
-        </ul>
-
-        <div class="llamado llamado--comercio">
-          <div>
-            <h3>Pruébalo 30 días con todo incluido.</h3>
-            <p>Creas tu cuenta en un minuto, sin tarjeta. Tus datos se conservan cuando decidas continuar.</p>
-          </div>
-          <div class="llamado__acciones">
-            <a class="boton boton--comercio" href="https://app.codalea.com.co/registro">Crear mi cuenta gratis</a>
-            <a class="enlace-flecha" href="#contacto" data-producto-destino="{{producto}}">Prefiero una demo</a>
+            <form class="lectura" novalidate data-lectura>
+              <div class="lectura__fila">
+                <label for="lectura-km">Nueva lectura (km)</label>
+                <span class="simulacion">Simulación</span>
+              </div>
+              <div class="lectura__campo">
+                <input id="lectura-km" name="lectura" type="text" inputmode="numeric" autocomplete="off" aria-describedby="lectura-rango lectura-estado" />
+                <button class="boton" type="submit">Registrar lectura</button>
+              </div>
+              <p class="mono lectura__rango" id="lectura-rango" data-lectura-rango>Rango válido: 86.420 – 91.420 km</p>
+              <p class="lectura__estado" id="lectura-estado" role="status" aria-live="polite" data-lectura-estado></p>
+            </form>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="capitulo" id="como-trabajamos" aria-labelledby="trabajamos-titulo">
+    <section class="seccion talon" aria-labelledby="talon-titulo">
       <div class="contenedor">
-        <header class="capitulo__cabeza">
-          <p class="capitulo__numero">03 — Cómo trabajamos</p>
-          <div>
-            <h2 class="capitulo__titulo" id="trabajamos-titulo">Lo que te prometemos es lo que ya funciona.</h2>
-            <p class="capitulo__bajada">Preferimos mostrar el producto a prometer funciones. Esto es lo que puedes comprobar en la demo o en tu prueba gratis.</p>
-          </div>
-        </header>
-
-        <ul class="pilares">
-          <li>
-            <p class="pilares__numero">01</p>
-            <h3>Valida antes de guardar</h3>
-            <p>Un kilometraje imposible, una reserva que se cruza, un pago que no cuadra o una venta sin existencias se rechazan en el momento, no aparecen después en un reporte.</p>
-          </li>
-          <li>
-            <p class="pilares__numero">02</p>
-            <h3>Cada empresa ve lo suyo</h3>
-            <p>La información de cada empresa está separada desde la base de datos. Un usuario no llega a los datos de otra aunque cambie la dirección en el navegador.</p>
-          </li>
-          <li>
-            <p class="pilares__numero">03</p>
-            <h3>Probado como lo usaría una persona</h3>
-            <p>Antes de cada versión recorremos la aplicación con pruebas automáticas que hacen clic, escriben y se equivocan como lo haría alguien en su primer día.</p>
-          </li>
-          <li>
-            <p class="pilares__numero">04</p>
-            <h3>Empezar es corto</h3>
-            <p>Conversamos sobre tu operación, cargas tus datos desde Excel con vista previa de errores y te acompañamos por WhatsApp mientras arrancas.</p>
-          </li>
-        </ul>
+        <div class="talon__cuerpo">
+          <h2 id="talon-titulo">Míralo con tus propios vehículos.</h2>
+          <p>En la demo cargamos algunos de tus vehículos y hacemos el recorrido completo.</p>
+          <p class="mono">Precio · <span data-precio>por definir</span></p>
+          <a class="boton" href="#contacto" data-producto-destino="AstraSystems">Pedir demo de AstraSystems <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+        </div>
+        <img class="talon__llaves" src="assets/img/gen/llaves.webp" width="1600" height="1600" alt="" loading="lazy" decoding="async" />
       </div>
     </section>
 
-    <section class="capitulo capitulo--contacto" id="contacto" aria-labelledby="contacto-titulo">
-      <div class="contenedor contacto">
-        <div class="contacto__texto">
-          <p class="capitulo__numero">04 — Hablemos</p>
-          <h2 class="capitulo__titulo" id="contacto-titulo">Cuéntanos qué necesitas.</h2>
-          <p class="capitulo__bajada">Te respondemos en horario hábil, de lunes a viernes, por el canal que elijas.</p>
-          <div class="canales">
-            <a class="canal canal--whatsapp" href="https://wa.me/573229136824?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20productos%20de%20Codalea." data-whatsapp>
-              <span class="canal__etiqueta">WhatsApp</span>
-              <span class="canal__valor">+57 322 913 6824</span>
-            </a>
-            <a class="canal" href="mailto:contacto@codalea.com.co">
-              <span class="canal__etiqueta">Correo</span>
-              <span class="canal__valor">contacto@codalea.com.co</span>
-            </a>
-          </div>
+    <section class="trabajamos" id="como-trabajamos" aria-labelledby="trabajamos-titulo">
+      <div class="trabajamos__franja">
+        <img src="assets/img/gen/taller.webp" width="2800" height="1200" alt="" loading="lazy" decoding="async" />
+      </div>
+      <div class="seccion">
+        <div class="contenedor">
+          <h2 id="trabajamos-titulo">Cuatro cosas que puedes poner a prueba.</h2>
+          <table class="tabla">
+            <thead>
+              <tr><th scope="col">Lo que decimos</th><th scope="col">Cómo lo compruebas</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><span class="numeral" aria-hidden="true">01</span><span>Valida antes de guardar</span></th><td>Vende algo sin existencias o registra un kilometraje menor: lo rechaza en el momento.</td></tr>
+              <tr><th scope="row"><span class="numeral" aria-hidden="true">02</span><span>Cada empresa ve lo suyo</span></th><td>Los datos están separados desde la base de datos. Cambiar la dirección en el navegador no da acceso a otra empresa.</td></tr>
+              <tr><th scope="row"><span class="numeral" aria-hidden="true">03</span><span>Lo probamos antes que tú</span></th><td>Cada versión se recorre completa, clic por clic, antes de publicarse.</td></tr>
+              <tr><th scope="row"><span class="numeral" aria-hidden="true">04</span><span>Empezar es corto</span></th><td>Cargas tus datos desde Excel con vista previa de errores y te acompañamos por WhatsApp.</td></tr>
+            </tbody>
+          </table>
         </div>
+      </div>
+    </section>
 
+    <section class="contacto" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="contacto__tinta">
+        <h2 id="contacto-titulo">Escríbenos. Responde una persona.</h2>
+        <p>De lunes a viernes, en horario hábil.</p>
+        <div class="contacto__canales">
+          <a class="contacto__telefono" href="https://wa.me/573229136824?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20productos%20de%20Codalea." data-whatsapp>+57 322 913 6824</a>
+          <a class="boton boton--bien" href="https://wa.me/573229136824?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20productos%20de%20Codalea." data-whatsapp><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg>Abrir WhatsApp</a>
+          <a class="enlace" href="mailto:contacto@codalea.com.co"><svg class="icono" aria-hidden="true"><use href="#i-correo"/></svg>contacto@codalea.com.co</a>
+        </div>
+      </div>
+
+      <div class="contacto__carta">
         <form class="formulario" action="/api/solicitud" method="post" novalidate data-formulario>
-          <div class="campo">
+          <div class="campo-form">
             <label for="f-nombre">Nombre</label>
             <input id="f-nombre" name="nombre" type="text" autocomplete="name" maxlength="120" required />
           </div>
-          <div class="campo">
+          <div class="campo-form">
             <label for="f-empresa">Empresa</label>
             <input id="f-empresa" name="empresa" type="text" autocomplete="organization" maxlength="160" required />
           </div>
-          <div class="campo">
+          <div class="campo-form">
             <label for="f-correo">Correo</label>
             <input id="f-correo" name="correo" type="email" autocomplete="email" maxlength="160" required />
           </div>
-          <div class="campo">
+          <div class="campo-form">
             <label for="f-telefono">Celular <span class="opcional">(opcional)</span></label>
             <input id="f-telefono" name="telefono" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" />
           </div>
-          <div class="campo">
+          <div class="campo-form">
             <label for="f-producto">Producto que te interesa</label>
             <select id="f-producto" name="producto" required data-producto>
               <option value="">Elige uno</option>
@@ -401,7 +653,7 @@
               <option>Los dos</option>
             </select>
           </div>
-          <div class="campo">
+          <div class="campo-form">
             <label for="f-canal">¿Cómo prefieres que te respondamos?</label>
             <select id="f-canal" name="canal">
               <option>Correo</option>
@@ -409,7 +661,7 @@
               <option>Llamada</option>
             </select>
           </div>
-          <div class="campo campo--ancho">
+          <div class="campo-form campo-form--ancho">
             <label for="f-tamano">Tamaño de tu operación <span class="opcional">(opcional)</span></label>
             <select id="f-tamano" name="tamano">
               <option value="">Prefiero contarlo después</option>
@@ -419,15 +671,15 @@
               <option>Más de 200</option>
             </select>
           </div>
-          <div class="campo campo--ancho">
+          <div class="campo-form campo-form--ancho">
             <label for="f-mensaje">¿Qué te gustaría resolver? <span class="opcional">(opcional)</span></label>
             <textarea id="f-mensaje" name="mensaje" rows="4" maxlength="2000"></textarea>
           </div>
-          <div class="campo campo--trampa" aria-hidden="true">
+          <div class="campo-form campo-form--trampa" aria-hidden="true">
             <label for="f-sitio">Sitio web</label>
             <input id="f-sitio" name="sitio" type="text" tabindex="-1" autocomplete="off" />
           </div>
-          <div class="campo campo--ancho autorizacion">
+          <div class="campo-form campo-form--ancho autorizacion">
             <label class="casilla">
               <input type="checkbox" name="autorizaDatos" value="si" required />
               <span>Autorizo a Codalea a usar estos datos para responder mi solicitud, según la <a href="privacidad.html">política de tratamiento de datos</a>.</span>
@@ -437,11 +689,44 @@
               <span>Quiero recibir novedades de los productos de Codalea (opcional).</span>
             </label>
           </div>
-          <div class="campo--ancho formulario__pie">
-            <button class="boton boton--claro" type="submit" data-enviar>Enviar solicitud</button>
+          <div class="campo-form--ancho formulario__pie">
+            <button class="boton" type="submit" data-enviar>Enviar solicitud</button>
             <p class="formulario__estado" role="status" aria-live="polite" data-estado></p>
           </div>
         </form>
+        <div class="recibido" hidden tabindex="-1" data-recibido>
+          <p class="mono">Solicitud</p>
+          <strong>Recibido</strong>
+          <p>Te respondemos en horario hábil por el canal que elegiste.</p>
+          <svg class="sello" viewBox="0 0 220 84" role="img" aria-label="Recibido">
+            <g filter="url(#gastado)">
+              <rect x="4" y="4" width="212" height="76" rx="6" fill="none" stroke="currentColor" stroke-width="5"/>
+              <text x="110" y="57" text-anchor="middle" font-size="42" textLength="184" lengthAdjust="spacingAndGlyphs">RECIBIDO</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="cierre oscuro" id="cierre" aria-labelledby="cierre-titulo">
+      <div class="cortina" aria-hidden="true"></div>
+      <span class="cierre__rotulo cierre__rotulo--a" aria-hidden="true">Cierra</span>
+      <span class="cierre__rotulo cierre__rotulo--b" aria-hidden="true">el día</span>
+      <div class="cierre__tirilla" data-observar>
+        <div class="tirilla">
+          <div class="tirilla__papel">
+            <h2 class="visualmente-oculto" id="cierre-titulo">Cierra el día con una cuenta gratis</h2>
+            <ul class="tirilla__lineas">
+              <li><span>Prueba</span><b>30 días · Gratis</b></li>
+              <li><span>Tarjeta</span><b>no se pide</b></li>
+              <li><span>Crear la cuenta</span><b>1 minuto</b></li>
+              <li><span>Tus datos</span><b>se conservan</b></li>
+              <li><span>Después</span><b data-precio>Precio por definir</b></li>
+            </ul>
+            <div class="cierre__perforacion" aria-hidden="true"></div>
+            <a class="boton" href="https://app.codalea.com.co/registro">Crear mi cuenta gratis <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -449,13 +734,28 @@
   <footer class="pie">
     <div class="contenedor pie__fila">
       <div class="pie__marca">
-        <img src="assets/svg/codalea-logo.svg" alt="Codalea" width="132" height="30" />
-        <p>Software operativo hecho en Colombia.</p>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 32" fill="none" role="img" aria-label="Codalea" width="132" height="30">
+          <defs>
+            <linearGradient id="codGradPie" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#21D4FD"/>
+              <stop offset="100%" stop-color="#7C3AED"/>
+            </linearGradient>
+          </defs>
+          <g transform="translate(0, 4)">
+            <polygon points="12,0 20,4 20,12 12,16 4,12 4,4" stroke="url(#codGradPie)" stroke-width="1.5" fill="none"/>
+            <polygon points="12,4 17,7 17,11 12,14 7,11 7,7" fill="url(#codGradPie)" opacity="0.6"/>
+            <line x1="12" y1="0" x2="12" y2="16" stroke="url(#codGradPie)" stroke-width="0.8" opacity="0.4"/>
+            <line x1="4" y1="4" x2="20" y2="12" stroke="url(#codGradPie)" stroke-width="0.8" opacity="0.4"/>
+            <line x1="20" y1="4" x2="4" y2="12" stroke="url(#codGradPie)" stroke-width="0.8" opacity="0.4"/>
+          </g>
+          <text x="28" y="21" font-family="Inter, sans-serif" font-weight="600" font-size="14" fill="#E2E8F0" letter-spacing="0.5">codalea</text>
+        </svg>
+        <p>Software hecho en Colombia.</p>
       </div>
       <nav class="pie__enlaces" aria-label="Pie de página">
-        <a href="#astrasystems">AstraSystems</a>
-        <a href="#comercio">{{producto}}</a>
-        <a href="https://app.codalea.com.co/ingresar">Ingresar a {{producto}}</a>
+        <a href="#vehiculos">AstraSystems</a>
+        <a href="#talleres">{{producto}}</a>
+        <a href="https://app.codalea.com.co/ingresar">Ingresar</a>
         <a href="privacidad.html">Tratamiento de datos</a>
         <a href="terminos.html">Términos de uso</a>
       </nav>
@@ -463,13 +763,15 @@
     </div>
   </footer>
 
-  <a class="whatsapp-flotante" href="https://wa.me/573229136824?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20productos%20de%20Codalea." data-whatsapp aria-label="Escribir por WhatsApp">
-    <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.28-.2-.57-.35z"/><path d="M12 0C5.37 0 0 5.37 0 12c0 2.13.56 4.13 1.53 5.86L.06 23.2a.75.75 0 0 0 .92.92l5.35-1.47A11.94 11.94 0 0 0 12 24c6.63 0 12-5.37 12-12S18.63 0 12 0zm0 22a9.94 9.94 0 0 1-5.07-1.38l-.36-.22-3.75 1.03 1.03-3.75-.22-.36A9.94 9.94 0 0 1 2 12C2 6.48 6.48 2 12 2s10 4.48 10 10-4.48 10-10 10z"/></svg>
-  </a>
+  <div class="barra-movil">
+    <a class="boton" href="https://app.codalea.com.co/registro">Probar gratis</a>
+    <a class="barra-movil__whatsapp" href="https://wa.me/573229136824?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20productos%20de%20Codalea." data-whatsapp aria-label="Escribir por WhatsApp"><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
+  </div>
+  <a class="whatsapp" href="https://wa.me/573229136824?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20productos%20de%20Codalea." data-whatsapp aria-label="Escribir por WhatsApp"><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
 
   <dialog class="visor" aria-label="Captura ampliada" data-visor>
-    <button type="button" class="visor__cerrar" data-visor-cerrar><span class="visualmente-oculto">Cerrar</span><span aria-hidden="true">×</span></button>
-    <img alt="" data-visor-imagen />
+    <button type="button" class="visor__cerrar" data-visor-cerrar><span class="visualmente-oculto">Cerrar</span><svg class="icono" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <div class="visor__lienzo" data-visor-lienzo></div>
     <p class="visor__pie" data-visor-pie></p>
   </dialog>
 
