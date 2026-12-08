@@ -36,6 +36,8 @@ jobs:
           npm test
 
       - name: Archivos a publicar con la marca del producto
+        env:
+          MARCA_PRODUCTO: Orverk
         run: |
           node web/herramientas/marca.mjs publicar
           if grep -rl "{{producto}}\|{{consola}}" publicar; then echo "Quedaron marcadores sin reemplazar"; exit 1; fi
